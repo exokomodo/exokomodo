@@ -58,3 +58,8 @@ TODO: Description
   - Contains CSS that is scoped to the page/component that it represents
   - Isolates the CSS definitions for a page/component to the associated page/component
   - Should be preferred over using `.css` files whenever possible, importing `.css` files that are needed
+
+## License
+
+Code in this repository is licensed under MIT No Attribution (`MIT-0`, `Copyright 2026 ExoKomodo`) — see [LICENSE](LICENSE). Non-code material and content are dedicated to the public domain under `CC0-1.0`. Vendored third-party assets (such as `open-iconic`) retain their upstream licenses.
+
